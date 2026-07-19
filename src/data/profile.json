@@ -1,0 +1,53 @@
+{
+  "firstName": "Mursaleen",
+  "fullName": "Muhammad Mursaleen Khan",
+  "roles": [
+    "Machine Learning Engineer",
+    "Computer Vision Engineer",
+    "Deep Learning Researcher",
+    "Cybersecurity Enthusiast",
+    "AI Solutions Builder"
+  ],
+  "eyebrow": "Welcome to my portfolio",
+  "tagline": "I design and ship end-to-end AI systems — from CNN-based diagnostic models to deployed products — turning medical imaging and real-world data into decisions people can trust.",
+  "location": "Narowal, Punjab, Pakistan",
+  "email": "mursaleenkhans786@gmail.com",
+  "phone": "+92 345 0574292",
+  "avatar": "/src/assets/avatar.jpg",
+  "summary": [
+    "I'm a Computer Science graduate (2026) from the University of Narowal with a strong foundation in machine learning, deep learning, computer vision, and NLP. My flagship work is a multi-model medical diagnosis system that combines ResNet50 and MobileNetV2 for kidney and brain imaging, paired with an Ollama-powered LLM that turns raw predictions into readable clinical reports.",
+    "Outside of healthcare AI, I care about systems that hold up under real conditions — which is why I split my time between model building, cybersecurity fundamentals, and shipping usable interfaces around the models I train."
+  ],
+  "stats": [
+    { "label": "Projects Shipped", "value": 8, "type": "count" },
+    { "label": "Certifications", "value": 4, "type": "count" },
+    { "label": "Kidney CT Accuracy", "value": 98.81, "type": "decimal", "suffix": "%" },
+    { "label": "Graduating Class", "value": "2026", "type": "static" }
+  ],
+  "education": [
+    {
+      "degree": "BS Computer Science",
+      "institution": "University of Narowal",
+      "meta": "2022 – 2026",
+      "detail": "Final Year Project: Multi-Model AI-Based Medical Diagnosis System (ResNet50, MobileNetV2, NLP, Ollama)."
+    },
+    {
+      "degree": "FSc Pre-Engineering",
+      "institution": "Royal College of Science, Narowal Campus",
+      "meta": "2019 – 2021",
+      "detail": "Foundation in mathematics and physics ahead of a computing degree."
+    }
+  ],
+  "focusAreas": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Deep Learning",
+    "Computer Vision",
+    "NLP",
+    "MLOps"
+  ],
+  "languages": [
+    { "name": "English", "level": "Professional" },
+    { "name": "Urdu", "level": "Native" }
+  ]
+}

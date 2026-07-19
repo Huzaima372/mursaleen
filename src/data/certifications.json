@@ -1,0 +1,36 @@
+[
+  {
+    "group": "Internships",
+    "items": [
+      {
+        "title": "ML/AI Internship",
+        "issuer": "Developer Hub Corporation",
+        "meta": "MK-M2 Track · 2025",
+        "link": ""
+      },
+      {
+        "title": "ML Internship & Training",
+        "issuer": "Arch Technologies",
+        "meta": "2025",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "group": "Trainings & Course Completions",
+    "items": [
+      {
+        "title": "Ethical Hacking & Pen Testing",
+        "issuer": "Self-Study / Practical Application",
+        "meta": "",
+        "link": ""
+      },
+      {
+        "title": "Network Design & Configuration",
+        "issuer": "Cisco Packet Tracer",
+        "meta": "Academic Certification",
+        "link": ""
+      }
+    ]
+  }
+]

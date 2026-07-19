@@ -1,0 +1,204 @@
+[
+  {
+    "slug": "medical-diagnostic-assistant",
+    "title": "Medical Diagnostic Assistant (MDI)",
+    "category": "Healthcare AI",
+    "year": "2026",
+    "featured": true,
+    "description": "Multi-model system for kidney stone (CT) and brain tumor (MRI) detection, with Ollama-powered NLP for automated clinical report generation.",
+    "writeup": "MDI is a multi-model diagnostic system built to reduce the manual workload of reading kidney CT and brain MRI scans. It combines a ResNet50 classifier tuned for kidney CT imaging with a MobileNetV2 classifier for brain MRI, so each modality gets an architecture suited to it rather than a one-size-fits-all model. Predictions are then handed to an Ollama-powered NLP layer that drafts a structured, human-readable clinical report instead of a bare label and confidence score. The pipeline covers image preprocessing, augmentation, and transfer learning, with performance tracked across accuracy, precision, recall, F1-score, and confusion matrices to keep the models honest as they were tuned.",
+    "tags": [
+      "ResNet50",
+      "MobileNetV2",
+      "NLP",
+      "Ollama",
+      "TensorFlow",
+      "Computer Vision"
+    ],
+    "links": {
+      "repo": "https://github.com/mursaleenkhan11",
+      "demo": ""
+    },
+    "metrics": [
+      {
+        "label": "Kidney CT Accuracy",
+        "value": "98.81%"
+      },
+      {
+        "label": "Models Combined",
+        "value": "2"
+      }
+    ],
+    "thumbnail": "medical"
+  },
+  {
+    "slug": "telco-churn-prediction",
+    "title": "Telco Customer Churn Prediction",
+    "category": "Machine Learning",
+    "year": "2025",
+    "featured": true,
+    "description": "Compared Logistic Regression and Random Forest across 7,000+ customer records; grid-search tuning lifted F1-score by 8% over baseline.",
+    "writeup": "This project set out to predict which telecom customers were likely to churn using a dataset of 7,000+ customer records. Logistic Regression and Random Forest models were benchmarked against each other after an automated data transformation workflow handled feature engineering. Grid-search hyperparameter tuning improved the F1-score by 8% over the baseline. Confusion matrix and feature importance analysis surfaced the top three churn predictors, which were translated into actionable retention recommendations for the business side.",
+    "tags": [
+      "Scikit-learn",
+      "Python",
+      "Feature Engineering",
+      "Grid Search"
+    ],
+    "links": {
+      "repo": "https://github.com/mursaleenkhan11/MK-M2-Developer-Hub-Corporation-ML-AI-Internship.github.io-main",
+      "demo": ""
+    },
+    "metrics": [
+      {
+        "label": "F1-score Lift",
+        "value": "+8%"
+      },
+      {
+        "label": "Records Analyzed",
+        "value": "7,000+"
+      }
+    ],
+    "thumbnail": "analytics"
+  },
+  {
+    "slug": "spam-email-classifier",
+    "title": "Spam Email Classifier",
+    "category": "Machine Learning",
+    "year": "2025",
+    "featured": false,
+    "description": "Naive Bayes + TF-IDF text classifier detecting spam with 95%+ accuracy across 5,000+ emails, validated with cross-validation.",
+    "writeup": "A text classification model built with Naive Bayes and TF-IDF vectorization to separate spam from legitimate email. The preprocessing pipeline handled tokenization, stopword removal, and text normalization across a dataset of 5,000+ emails. The final model reached 95%+ accuracy, validated with cross-validation and confusion matrix analysis to confirm it generalized rather than overfitting to the training set.",
+    "tags": [
+      "NLP",
+      "Scikit-learn",
+      "Python",
+      "TF-IDF"
+    ],
+    "links": {
+      "repo": "",
+      "demo": ""
+    },
+    "metrics": [
+      {
+        "label": "Accuracy",
+        "value": "95%+"
+      },
+      {
+        "label": "Emails Processed",
+        "value": "5,000+"
+      }
+    ],
+    "thumbnail": "nlp"
+  },
+  {
+    "slug": "predictive-analytics-dashboard",
+    "title": "Predictive Analytics Dashboard",
+    "category": "Machine Learning",
+    "year": "2024",
+    "featured": false,
+    "description": "Interactive Streamlit dashboard integrating ML regression models to visualize and predict trends from structured datasets.",
+    "writeup": "An interactive dashboard built in Streamlit that pairs data visualization with regression models to forecast trends from structured datasets. Feature selection and hyperparameter tuning were applied to keep the underlying models performant, while the interface let non-technical users explore predictions without touching the code.",
+    "tags": [
+      "Streamlit",
+      "Pandas",
+      "Python",
+      "Regression"
+    ],
+    "links": {
+      "repo": "",
+      "demo": ""
+    },
+    "metrics": [
+      {
+        "label": "Deployment",
+        "value": "Streamlit"
+      }
+    ],
+    "thumbnail": "analytics"
+  },
+  {
+    "slug": "car-rental-maintenance-system",
+    "title": "Car Rental & Maintenance System",
+    "category": "Software Engineering",
+    "year": "2023",
+    "featured": false,
+    "description": "Object-oriented C++ application for rental operations and service tracking; modular design cut code redundancy by 40%.",
+    "writeup": "A fully object-oriented C++ application managing rental operations, vehicle service tracking, and customer records. The architecture leaned on encapsulation, inheritance, and polymorphism to keep the codebase modular, cutting code redundancy by 40% compared to an earlier procedural draft. Persistent storage across sessions was handled with structured file I/O.",
+    "tags": [
+      "C++",
+      "OOP",
+      "File I/O"
+    ],
+    "links": {
+      "repo": "https://github.com/mursaleenkhan11/CPP-OOP_PROJECTS.github.io-main",
+      "demo": ""
+    },
+    "metrics": [
+      {
+        "label": "Redundancy Cut",
+        "value": "40%"
+      }
+    ],
+    "thumbnail": "software"
+  },
+  {
+    "slug": "bank-management-system",
+    "title": "Bank Management System",
+    "category": "Software Engineering",
+    "year": "2023",
+    "featured": false,
+    "description": "Console-based banking simulator supporting account creation, fund transactions, and balance inquiries with persistent file storage.",
+    "writeup": "A console-based banking simulator supporting account creation, fund transfers, and balance inquiries. Data persistence was implemented with structured file handling in C++, so account state survives across sessions without a database dependency.",
+    "tags": [
+      "C++",
+      "File Handling"
+    ],
+    "links": {
+      "repo": "https://github.com/mursaleenkhan11/CPP-OOP_PROJECTS.github.io-main",
+      "demo": ""
+    },
+    "metrics": [],
+    "thumbnail": "software"
+  },
+  {
+    "slug": "network-design-jalal-sons",
+    "title": "Network Design \u2014 Jalal Sons Business",
+    "category": "Networking",
+    "year": "2023",
+    "featured": false,
+    "description": "Secure enterprise network design for a local business, including IP scheme planning, VLAN configuration, and connectivity testing.",
+    "writeup": "A secure enterprise network designed and deployed in Cisco Packet Tracer for a local business, covering IP address scheme planning, VLAN configuration, and end-to-end connectivity testing. The full topology, device configuration, and access control policies were documented for handover.",
+    "tags": [
+      "Cisco Packet Tracer",
+      "Networking",
+      "VLAN"
+    ],
+    "links": {
+      "repo": "",
+      "demo": ""
+    },
+    "metrics": [],
+    "thumbnail": "networking"
+  },
+  {
+    "slug": "cybersecurity-assessment-pftp",
+    "title": "Cybersecurity Assessment \u2014 PFTP",
+    "category": "Security",
+    "year": "2023",
+    "featured": false,
+    "description": "Authorized penetration testing to surface SQL injection, XSS, and misconfiguration vulnerabilities, with a remediation report.",
+    "writeup": "An authorized penetration test of the PFTP website using standard ethical hacking methodology. The assessment identified SQL injection, cross-site scripting (XSS), and configuration weaknesses, all documented in a structured vulnerability report with concrete remediation steps for the site owners.",
+    "tags": [
+      "Ethical Hacking",
+      "Security",
+      "Penetration Testing"
+    ],
+    "links": {
+      "repo": "",
+      "demo": ""
+    },
+    "metrics": [],
+    "thumbnail": "security"
+  }
+]

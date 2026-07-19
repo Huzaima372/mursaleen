@@ -1,0 +1,42 @@
+[
+  {
+    "category": "Programming Languages",
+    "items": [
+      { "name": "Python", "level": 95 },
+      { "name": "C++", "level": 78 },
+      { "name": "SQL", "level": 70 },
+      { "name": "JavaScript", "level": 65 },
+      { "name": "HTML / CSS", "level": 68 }
+    ]
+  },
+  {
+    "category": "ML / DL Frameworks",
+    "items": [
+      { "name": "TensorFlow / Keras", "level": 90 },
+      { "name": "Scikit-learn", "level": 82 },
+      { "name": "OpenCV", "level": 80 },
+      { "name": "NumPy / Pandas", "level": 88 },
+      { "name": "Matplotlib / Seaborn", "level": 84 },
+      { "name": "Feature Engineering", "level": 72 }
+    ]
+  },
+  {
+    "category": "AI Tools & Platforms",
+    "items": [
+      { "name": "Google Colab", "level": 85 },
+      { "name": "Streamlit", "level": 78 },
+      { "name": "Ollama / LLM Tooling", "level": 70 },
+      { "name": "Hugging Face", "level": 60 },
+      { "name": "MySQL", "level": 76 },
+      { "name": "Git / GitHub", "level": 82 }
+    ]
+  },
+  {
+    "category": "Cybersecurity & Networking",
+    "items": [
+      { "name": "Ethical Hacking", "level": 74 },
+      { "name": "Penetration Testing", "level": 70 },
+      { "name": "Network Design (Cisco)", "level": 68 }
+    ]
+  }
+]

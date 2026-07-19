@@ -1,0 +1,31 @@
+[
+  {
+    "role": "Final Year Project — Medical Diagnostic Assistant (MDI)",
+    "org": "University of Narowal",
+    "dates": "2025 — 2026",
+    "bullets": [
+      "Designed a multi-model diagnosis system combining ResNet50 (kidney CT) and MobileNetV2 (brain MRI).",
+      "Integrated Ollama-powered NLP to auto-generate structured, human-readable clinical reports.",
+      "Applied transfer learning, augmentation, and evaluation via accuracy, precision, recall, F1, and confusion matrix."
+    ]
+  },
+  {
+    "role": "ML / AI Intern",
+    "org": "Developer Hub Corporation · Remote",
+    "dates": "2025",
+    "bullets": [
+      "Implemented supervised learning models and evaluated them with accuracy, precision, recall, and F1-score.",
+      "Built and deployed an ML-powered web app end-to-end using Python and Streamlit.",
+      "Ran EDA and feature engineering on real-world datasets with Pandas and Matplotlib."
+    ]
+  },
+  {
+    "role": "Machine Learning Internship & Training",
+    "org": "Arch Technologies",
+    "dates": "2025",
+    "bullets": [
+      "Structured training covering core ML algorithms and applied deep learning fundamentals.",
+      "Hands-on practice across classification, regression, and model evaluation workflows."
+    ]
+  }
+]
