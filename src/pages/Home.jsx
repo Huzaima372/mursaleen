@@ -11,6 +11,7 @@ import skills from '../data/skills.json'
 import certifications from '../data/certifications.json'
 import projects from '../data/projects.json'
 import socials from '../data/socials.json'
+import avatar from '../assets/avatar.jpg'
 
 import Button from '../components/Button.jsx'
 import SectionHeading from '../components/SectionHeading.jsx'
@@ -61,7 +62,7 @@ export default function Home() {
               className="relative z-10 w-full h-full rounded-full overflow-hidden"
               style={{ border: '3px solid var(--surface)', boxShadow: '0 20px 50px -15px rgba(0,0,0,0.6)' }}
             >
-              <img src={profile.avatar} alt={`Portrait of ${profile.fullName}`} className="w-full h-full object-cover" />
+              <img src={avatar} alt={`Portrait of ${profile.fullName}`} className="w-full h-full object-cover" />
               <motion.div
                 className="absolute left-0 right-0 h-0.5 rounded-full"
                 style={{ background: 'linear-gradient(90deg, transparent, var(--accent-primary), transparent)', boxShadow: '0 0 12px 2px var(--accent-primary)' }}
